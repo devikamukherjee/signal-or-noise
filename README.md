@@ -80,6 +80,14 @@ python scripts/run_evaluation.py   # the burden-matched comparison tables
 python scripts/make_figures.py     # case-study figures (needs Chrome for kaleido)
 ```
 
+Developed on Python 3.12 (`.python-version`). The pins install on 3.10-3.14.
+
+**Deploying to Streamlit Community Cloud** — main file path is `app/Home.py`.
+Cloud fixes the Python version in *Advanced settings* at deploy time and does
+not read `.python-version`; changing it afterwards requires deleting and
+redeploying the app. The pins here are chosen so the install succeeds on any
+supported version, so that does not matter in practice.
+
 ## Honest limitations
 
 - **The cohort is synthetic.** It is generated from published parameter ranges,

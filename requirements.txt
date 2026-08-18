@@ -1,4 +1,9 @@
-numpy==2.2.6
+# numpy is floored at 2.3.2: it is the first release with cp314 wheels, and
+# Streamlit Community Cloud fixes an app's Python version at deploy time (the
+# .python-version file is NOT read). On a 3.14 deployment numpy 2.2.6 falls back
+# to a source build, which fails and aborts the whole install - taking plotly
+# with it. These pins install cleanly on Python 3.10 through 3.14.
+numpy==2.3.5
 pandas==2.3.3
 plotly==6.9.0
 streamlit==1.61.1
